@@ -1,0 +1,1 @@
+import mongoose from'mongoose';export default mongoose.model('Report',new mongoose.Schema({title:String,summary:String,format:String,createdBy:{type:mongoose.Schema.Types.ObjectId,ref:'User'},payload:Object},{timestamps:true}));

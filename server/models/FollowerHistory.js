@@ -1,0 +1,1 @@
+import mongoose from'mongoose';export default mongoose.model('FollowerHistory',new mongoose.Schema({date:Date,followers:Number,newFollowers:Number,lostFollowers:Number,returningUsers:Number,user:{type:mongoose.Schema.Types.ObjectId,ref:'User'}},{timestamps:true}));
